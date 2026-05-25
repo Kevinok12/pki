@@ -1,0 +1,12 @@
+apiVersion: pcm.osmp.my-project.com/v1alpha1
+kind: ServerCertificate
+metadata:
+  labels:
+    app.kubernetes.io/name: pki-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: servercertificate-sample
+spec:
+  tenantID: "00000000-0000-0000-0000-000000000001"
+  serverFqdn: "agent-server.example.com"
+  subjectAltNames:
+  - "agent-server.example.com"

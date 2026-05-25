@@ -1,0 +1,7 @@
+## Append samples of your project ##
+resources:
+- pcm_v1alpha1_tenant.yaml
+- pcm_v1alpha1_pki.yaml
+- pcm_v1alpha1_clientcertificate.yaml
+- pcm_v1alpha1_servercertificate.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

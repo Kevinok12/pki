@@ -1,0 +1,41 @@
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: manager-role
+rules:
+- apiGroups:
+  - pcm.osmp.my-project.com
+  resources:
+  - clientcertificates
+  - pkis
+  - servercertificates
+  - tenants
+  verbs:
+  - create
+  - delete
+  - get
+  - list
+  - patch
+  - update
+  - watch
+- apiGroups:
+  - pcm.osmp.my-project.com
+  resources:
+  - clientcertificates/finalizers
+  - pkis/finalizers
+  - servercertificates/finalizers
+  - tenants/finalizers
+  verbs:
+  - update
+- apiGroups:
+  - pcm.osmp.my-project.com
+  resources:
+  - clientcertificates/status
+  - pkis/status
+  - servercertificates/status
+  - tenants/status
+  verbs:
+  - get
+  - patch
+  - update

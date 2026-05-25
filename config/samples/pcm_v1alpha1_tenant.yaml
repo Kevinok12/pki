@@ -1,0 +1,12 @@
+apiVersion: pcm.osmp.my-project.com/v1alpha1
+kind: Tenant
+metadata:
+  labels:
+    app.kubernetes.io/name: pki-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: tenant-sample
+spec:
+  virtualRootTenantId: "00000000-0000-0000-0000-000000000001"
+  tenantId: "00000000-0000-0000-0000-000000000001"
+  serverFqdn: "agent-server.example.com"
+  serverId: "agent-server-1"
